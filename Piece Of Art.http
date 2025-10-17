@@ -1,0 +1,6 @@
+@Piece_Of_Art_HostAddress = http://localhost:5038
+
+GET {{Piece_Of_Art_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

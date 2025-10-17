@@ -1,0 +1,125 @@
+[
+  {
+    "ContainingType": "Piece_Of_Art.Controllers.ArtPiecesController",
+    "Method": "AddArtPiece",
+    "RelativePath": "api/ArtPieces",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Piece_Of_Art.Dto.CreateArtPiecesDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Piece_Of_Art.Controllers.ArtPiecesController",
+    "Method": "GetArts",
+    "RelativePath": "api/ArtPieces",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Piece_Of_Art.Controllers.ArtPiecesController",
+    "Method": "GetDistinct",
+    "RelativePath": "api/ArtPieces/Distinct Customer",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Piece_Of_Art.Controllers.ArtPiecesController",
+    "Method": "GetAlls",
+    "RelativePath": "api/ArtPieces/get All Category with Arts",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Piece_Of_Art.Controllers.ArtPiecesController",
+    "Method": "Summary",
+    "RelativePath": "api/ArtPieces/Summary",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Piece_Of_Art.Controllers.CategoryController",
+    "Method": "GetAllCategoreys",
+    "RelativePath": "api/Category",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Piece_Of_Art.Controllers.CategoryController",
+    "Method": "Deletifnopieces",
+    "RelativePath": "api/Category/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Piece_Of_Art.Controllers.CustomerController",
+    "Method": "GetAllCustomerDetails",
+    "RelativePath": "api/Customer",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Piece_Of_Art.Controllers.LoyaltyCardController",
+    "Method": "GetAllCards",
+    "RelativePath": "api/LoyaltyCard",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Piece_Of_Art.Controllers.LoyaltyCardController",
+    "Method": "updateCards",
+    "RelativePath": "api/LoyaltyCard/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Piece_Of_Art.Dto.LoyaltyCardDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

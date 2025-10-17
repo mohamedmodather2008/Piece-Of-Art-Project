@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mohammad\\Desktop\\wep api\\Piece Of Art\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{422C729B-78C3-4657-942A-E35C8251DAFA}|Piece Of Art.csproj|c:\\users\\mohammad\\desktop\\wep api\\piece of art\\controllers\\artpiecescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{422C729B-78C3-4657-942A-E35C8251DAFA}|Piece Of Art.csproj|solutionrelative:controllers\\artpiecescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{422C729B-78C3-4657-942A-E35C8251DAFA}|Piece Of Art.csproj|c:\\users\\mohammad\\desktop\\wep api\\piece of art\\repo\\artpiecerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{422C729B-78C3-4657-942A-E35C8251DAFA}|Piece Of Art.csproj|solutionrelative:repo\\artpiecerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{422C729B-78C3-4657-942A-E35C8251DAFA}|Piece Of Art.csproj|c:\\users\\mohammad\\desktop\\wep api\\piece of art\\repo\\categoryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{422C729B-78C3-4657-942A-E35C8251DAFA}|Piece Of Art.csproj|solutionrelative:repo\\categoryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{422C729B-78C3-4657-942A-E35C8251DAFA}|Piece Of Art.csproj|c:\\users\\mohammad\\desktop\\wep api\\piece of art\\interface\\iartpieces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{422C729B-78C3-4657-942A-E35C8251DAFA}|Piece Of Art.csproj|solutionrelative:interface\\iartpieces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{422C729B-78C3-4657-942A-E35C8251DAFA}|Piece Of Art.csproj|c:\\users\\mohammad\\desktop\\wep api\\piece of art\\dto\\artpiecesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{422C729B-78C3-4657-942A-E35C8251DAFA}|Piece Of Art.csproj|solutionrelative:dto\\artpiecesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__ProjectModels/ArtPieces_Mangment_System/True/SqlTable/dbo.customers.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{422C729B-78C3-4657-942A-E35C8251DAFA}|Piece Of Art.csproj|c:\\users\\mohammad\\desktop\\wep api\\piece of art\\interface\\icategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{422C729B-78C3-4657-942A-E35C8251DAFA}|Piece Of Art.csproj|solutionrelative:interface\\icategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IArtPieces.cs",
+              "DocumentMoniker": "C:\\Users\\Mohammad\\Desktop\\wep api\\Piece Of Art\\InterFace\\IArtPieces.cs",
+              "RelativeDocumentMoniker": "InterFace\\IArtPieces.cs",
+              "ToolTip": "C:\\Users\\Mohammad\\Desktop\\wep api\\Piece Of Art\\InterFace\\IArtPieces.cs",
+              "RelativeToolTip": "InterFace\\IArtPieces.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:26:24.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoryRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Mohammad\\Desktop\\wep api\\Piece Of Art\\Repo\\CategoryRepo.cs",
+              "RelativeDocumentMoniker": "Repo\\CategoryRepo.cs",
+              "ToolTip": "C:\\Users\\Mohammad\\Desktop\\wep api\\Piece Of Art\\Repo\\CategoryRepo.cs",
+              "RelativeToolTip": "Repo\\CategoryRepo.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwBsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:18:12.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ArtPieceRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Mohammad\\Desktop\\wep api\\Piece Of Art\\Repo\\ArtPieceRepo.cs",
+              "RelativeDocumentMoniker": "Repo\\ArtPieceRepo.cs",
+              "ToolTip": "C:\\Users\\Mohammad\\Desktop\\wep api\\Piece Of Art\\Repo\\ArtPieceRepo.cs",
+              "RelativeToolTip": "Repo\\ArtPieceRepo.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA3wCIAAACNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:59:01.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ArtPiecesController.cs",
+              "DocumentMoniker": "C:\\Users\\Mohammad\\Desktop\\wep api\\Piece Of Art\\Controllers\\ArtPiecesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ArtPiecesController.cs",
+              "ToolTip": "C:\\Users\\Mohammad\\Desktop\\wep api\\Piece Of Art\\Controllers\\ArtPiecesController.cs",
+              "RelativeToolTip": "Controllers\\ArtPiecesController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAUwFEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:05:11.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ArtPiecesDto.cs",
+              "DocumentMoniker": "C:\\Users\\Mohammad\\Desktop\\wep api\\Piece Of Art\\Dto\\ArtPiecesDto.cs",
+              "RelativeDocumentMoniker": "Dto\\ArtPiecesDto.cs",
+              "ToolTip": "C:\\Users\\Mohammad\\Desktop\\wep api\\Piece Of Art\\Dto\\ArtPiecesDto.cs",
+              "RelativeToolTip": "Dto\\ArtPiecesDto.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAswCEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:03:36.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "dbo.customers [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__ProjectModels/ArtPieces_Mangment_System/True/SqlTable/dbo.customers.sql",
+              "ToolTip": "dbo.customers [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-17T01:57:37.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ICategory.cs",
+              "DocumentMoniker": "C:\\Users\\Mohammad\\Desktop\\wep api\\Piece Of Art\\InterFace\\ICategory.cs",
+              "RelativeDocumentMoniker": "InterFace\\ICategory.cs",
+              "ToolTip": "C:\\Users\\Mohammad\\Desktop\\wep api\\Piece Of Art\\InterFace\\ICategory.cs",
+              "RelativeToolTip": "InterFace\\ICategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:17:17.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
